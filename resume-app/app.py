@@ -6,11 +6,14 @@ st.set_page_config(
     layout='wide',
 )
 
+st.markdown('[Github] (https://github.com/avsubedi) | [LinkedIn] (www.linkedin.com/in/abhash-subedi-20325b208)')
+
 RESUME = {
     'name': 'ABHASH SUBEDI',
     'location': 'Vancouver, BC, Canada',
     'email': 'stkavash1@gmail.com',
     'status': 'Canadian/Nepali Citizen | Open to Relocation',
+    
     'summary': (
         'Entry-level machine learning engineer with hands-on experience in Python and PyTorch, '
         'transformer models, computer vision and model evaluation. Builds the full workflow: '
@@ -23,7 +26,7 @@ RESUME = {
     ),
     'certifications': [
         'AWS Certified Generative AI Developer - Professional (Early Adopter) | AWS | Mar 2026',
-        'CompTIA Pentest+ | CompTIA',
+        'CompTIA Pentest+ (Expired) | CompTIA',
     ],
     'technical_skills': {
         'ML & Deep Learning': (
